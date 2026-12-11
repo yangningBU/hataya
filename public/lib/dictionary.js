@@ -1,12 +1,12 @@
 // Offline dictionary: builds a search index over every form of every word in
-// the lexicon (all conjugated verb forms, plurals, adjective forms) so that
+// the lexicon (all conjugated verb forms, plurals, adjective forms, adverbs) so that
 // any inflected form leads back to its dictionary entry.
 
 import { toPlain, searchKey, looseKey, isHebrew, stripNikkud } from './hebrew.js';
 import { makeExample } from './sentence.js';
 import { EXAMPLES_TSV } from './examples.js';
 import { conjugate, gizraOf, parseRoot, BINYANIM, SLOTS } from './conjugate.js';
-import { NOUNS, ADJECTIVES, VERBS } from './lexicon.js';
+import { NOUNS, ADJECTIVES, ADVERBS, VERBS } from './lexicon.js';
 
 const PREFIXES = ['ו', 'ה', 'ב', 'ל', 'מ', 'ש', 'כ'];
 
@@ -15,13 +15,15 @@ const withPlain = (f) => (f ? { n: f.n.normalize('NFC'), p: f.p || toPlain(f.n) 
 const EXAMPLES = new Map(
   EXAMPLES_TSV.trim().split('\n').filter((l) => l.trim()).map((l) => {
     const [key, he, en] = l.split('|');
-    return [key, makeExample(he, en)];
+    return [key.normalize('NFC'), makeExample(he, en)];
   }),
 );
 
 export function exampleKeyOf(entry) {
-  if (entry.type === 'noun') return [`n:${entry.lemma.p}/${entry.gender}`, `n:${entry.lemma.p}`];
+  // A noun's key can also be its vowelled form, for nouns spelled alike (חֲבֵרָה, חֶבְרָה).
+  if (entry.type === 'noun') return [`n:${entry.lemma.n}`, `n:${entry.lemma.p}/${entry.gender}`, `n:${entry.lemma.p}`];
   if (entry.type === 'adjective') return [`a:${entry.forms.ms.p}`];
+  if (entry.type === 'adverb') return [`d:${entry.lemma.p}`];
   return [`v:${stripNikkud(entry.rootSpec)}:${entry.binyan}`];
 }
 const exampleFor = (entry) => exampleKeyOf(entry).map((k) => EXAMPLES.get(k)).find(Boolean) || null;
@@ -34,6 +36,9 @@ function buildEntries() {
   for (const a of ADJECTIVES) {
     const forms = Object.fromEntries(Object.entries(a.forms).map(([k, f]) => [k, withPlain(f)]));
     entries.push({ ...a, forms, lemma: forms.ms, source: 'local' });
+  }
+  for (const d of ADVERBS) {
+    entries.push({ ...d, lemma: withPlain(d.lemma), source: 'local' });
   }
   for (const v of VERBS) {
     const entry = { root: v.r, binyan: v.b, ...v };
@@ -70,6 +75,8 @@ export function formsOf(entry) {
     if (entry.plural) out.push({ form: entry.plural, where: { kind: 'plural' } });
   } else if (entry.type === 'adjective') {
     for (const k of ['ms', 'fs', 'mp', 'fp']) if (entry.forms[k]) out.push({ form: entry.forms[k], where: { kind: k } });
+  } else if (entry.type === 'adverb') {
+    out.push({ form: entry.lemma, where: { kind: 'adverb' } });
   } else if (entry.type === 'verb' && entry.conj) {
     for (const tense of Object.keys(SLOTS)) {
       const t = entry.conj[tense];
@@ -116,7 +123,7 @@ function group(hits, extra = {}) {
     byEntry.get(h.entry).matches.push(h.where);
   }
   // Prefer entries where the query is the dictionary form itself.
-  const isLemma = (r) => r.matches.some((w) => ['singular', 'ms'].includes(w.kind) || w.tense === 'infinitive'
+  const isLemma = (r) => r.matches.some((w) => ['singular', 'ms', 'adverb'].includes(w.kind) || w.tense === 'infinitive'
     || (w.kind === 'plural' && r.entry.pluralOnly));
   return [...byEntry.values()].sort((a, b) => isLemma(b) - isLemma(a));
 }

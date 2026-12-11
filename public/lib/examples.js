@@ -1,5 +1,7 @@
 // One example sentence per built-in dictionary entry: key | Hebrew | English.
-// Keys: n:<noun>, a:<adjective>, v:<root>:<binyan>, using plain spelling.
+// Keys: n:<noun>, a:<adjective>, d:<adverb>, v:<root>:<binyan>, using plain
+// spelling. A noun's key may use its vowelled form instead, to tell apart
+// nouns spelled alike (n:חֶבְרָה, company, vs. n:חברה, friend).
 // The example word is wrapped in {braces}. A middle dot (·) marks a prefix
 // boundary where the plain spelling must not double a letter (הַ·יֶּלֶד → הילד);
 // it is never displayed.
@@ -548,4 +550,166 @@ v:אמן:hitpael|אֲנִי {מִתְאַמֵּן} שָׁלוֹשׁ פְּעָמ
 v:זקן:hitpael|כֻּלָּנוּ {מִזְדַּקְּנִים}.|We're all getting older.
 v:שגע:hitpael|{הִשְׁתַּגַּעְתָּ}?|Have you lost your mind?
 v:ברך:hitpael|{הִתְבָּרַכְנוּ} בְּ·יֶלֶד שֵׁנִי.|We were blessed with a second child.
+n:תוכן|{הַתֹּכֶן} שֶׁל הַסֵּפֶר מְעַנְיֵן מְאֹד.|The content of the book is very interesting.
+n:טוחן|רוֹפֵא הַשִּׁנַּיִם בָּדַק אֶת {הַטּוֹחֵן} שֶׁלִּי.|The dentist checked my molar.
+n:מטחנה|קָנִיתִי {מַטְחֵנָה} חֲדָשָׁה לְקָפֶה.|I bought a new coffee grinder.
+n:שירות|קִבַּלְנוּ {שֵׁרוּת} מְצֻיָּן בַּמִּסְעָדָה.|We got excellent service at the restaurant.
+n:מידע|אֲנִי צָרִיךְ עוֹד {מֵידָע} עַל הַטִּיּוּל.|I need more information about the trip.
+n:מדע|הִיא אוֹהֶבֶת {מַדָּע} וּמָתֵמָטִיקָה.|She loves science and math.
+n:מחקר|הוּא עוֹבֵד עַל {מֶחְקָר} חָדָשׁ.|He's working on a new study.
+n:חֶבְרָה|אִמָּא שֶׁלִּי עוֹבֶדֶת {בְּחֶבְרָה} גְּדוֹלָה.|My mom works at a big company.
+n:ממשלה|{הַמֶּמְשָׁלָה} הֶחְלִיטָה עַל חֹק חָדָשׁ.|The government decided on a new law.
+n:חוק|זֶה {חֹק} חָשׁוּב מְאֹד.|This is a very important law.
+n:משפט|תִּכְתֹּב {מִשְׁפָּט} עִם הַמִּלָּה הַזֹּאת.|Write a sentence with this word.
+n:כתובת|מָה {הַכְּתֹבֶת} שֶׁלְּךָ?|What's your address?
+n:מטרה|{הַמַּטָּרָה} שֶׁלִּי הִיא לְדַבֵּר עִבְרִית.|My goal is to speak Hebrew.
+n:תוצאה|חִכִּינוּ {לַתּוֹצָאוֹת} שֶׁל הַבְּחִינָה.|We waited for the exam results.
+n:סיבה|מָה {הַסִּבָּה}?|What's the reason?
+n:דוגמה|תֵּן לִי {דֻּגְמָה}.|Give me an example.
+n:החלטה|זֹאת {הַחְלָטָה} קָשָׁה.|That's a hard decision.
+n:הזדמנות|זֹאת {הִזְדַּמְּנוּת} טוֹבָה לִלְמֹד.|This is a good chance to learn.
+n:זיכרון|יֵשׁ לִי {זִכָּרוֹן} טוֹב.|I have a good memory.
+n:רגש|קָשֶׁה לוֹ לְדַבֵּר עַל {רְגָשׁוֹת}.|It's hard for him to talk about feelings.
+n:פחד|יֵשׁ לָהּ {פַּחַד} מִ·כְּלָבִים.|She's afraid of dogs.
+n:שמחה|כֻּלָּם רָקְדוּ {בַּשִּׂמְחָה}.|Everyone danced at the celebration.
+n:כעס|הוּא צָעַק מִ·תּוֹךְ {כַּעַס}.|He shouted out of anger.
+n:מזל|אֵיזֶה {מַזָּל}!|What luck!
+n:סוד|אַל תְּסַפֵּר לְאַף אֶחָד, זֶה {סוֹד}.|Don't tell anyone, it's a secret.
+n:אמת|הוּא תָּמִיד אוֹמֵר אֶת {הָאֱמֶת}.|He always tells the truth.
+n:שקר|זֶה {שֶׁקֶר}!|That's a lie!
+n:כבוד|צָרִיךְ לְדַבֵּר לַהוֹרִים {בְּכָבוֹד}.|You should speak to your parents with respect.
+n:חירות|פֶּסַח הוּא חַג שֶׁל {חֵרוּת}.|Passover is a holiday of freedom.
+n:חופשה|אֲנַחְנוּ נוֹסְעִים {לְחֻפְשָׁה} בְּאֵילַת.|We're going on vacation in Eilat.
+n:טבע|אֲנִי אוֹהֵב לְטַיֵּל {בַּטֶּבַע}.|I love hiking in nature.
+n:תרבות|אֲנִי מִתְעַנְיֵן {בְּתַרְבּוּת} יִשְׂרְאֵלִית.|I'm interested in Israeli culture.
+n:כלכלה|{הַכַּלְכָּלָה} בַּמְּדִינָה מִשְׁתַּפֶּרֶת.|The country's economy is improving.
+n:פרה|{הַפָּרָה} נוֹתֶנֶת חָלָב.|The cow gives milk.
+n:עכבר|רָאִיתִי {עַכְבָּר} בַּמִּטְבָּח!|I saw a mouse in the kitchen!
+n:ארנב|{הָאַרְנָב} אוֹכֵל גֶּזֶר.|The rabbit is eating a carrot.
+n:דוב|{הַדֹּב} יָשֵׁן כָּל הַחֹרֶף.|The bear sleeps all winter.
+n:אריה|{הָאַרְיֵה} הוּא מֶלֶךְ הַחַיּוֹת.|The lion is the king of the animals.
+n:פיל|{לַפִּיל} יֵשׁ אֹזְנַיִם גְּדוֹלוֹת.|The elephant has big ears.
+n:נחש|פָּחַדְתִּי {מֵהַנָּחָשׁ}.|I was scared of the snake.
+n:קוף|{הַקּוֹף} קָפַץ עַל הָעֵץ.|The monkey jumped onto the tree.
+n:מקרר|יֵשׁ חָלָב {בַּמְּקָרֵר}.|There's milk in the fridge.
+n:תנור|הָעוּגָה {בַּתַּנּוּר}.|The cake is in the oven.
+n:סיר|הַמָּרָק {בַּסִּיר} הַגָּדוֹל.|The soup is in the big pot.
+n:כיור|הַצַּלָּחוֹת {בַּכִּיּוֹר}.|The plates are in the sink.
+n:מראה|הִיא מִסְתַּכֶּלֶת {בַּמַּרְאָה}.|She's looking in the mirror.
+n:מטרייה|קַח {מִטְרִיָּה}, יוֹרֵד גֶּשֶׁם.|Take an umbrella, it's raining.
+n:מפה|תִּסְתַּכֵּל {בַּמַּפָּה}.|Look at the map.
+n:ארנק|שָׁכַחְתִּי אֶת {הָאַרְנָק} בַּבַּיִת.|I forgot my wallet at home.
+n:מתכון|זֶה {הַמַּתְכּוֹן} שֶׁל סָבְתָא.|This is Grandma's recipe.
+n:ספרייה|אֲנִי לוֹקֵחַ סְפָרִים {מֵהַסִּפְרִיָּה}.|I borrow books from the library.
+n:מוזיאון|בִּקַּרְנוּ {בַּמּוּזֵיאוֹן}.|We visited the museum.
+n:תחנה|אֲנִי מְחַכֶּה {בַּתַּחֲנָה}.|I'm waiting at the stop.
+n:בנק|אֲנִי הוֹלֵךְ {לַבַּנְק}.|I'm going to the bank.
+n:מלון|יָשַׁנּוּ {בְּמָלוֹן} עַל הַ·יָּם.|We stayed at a hotel on the sea.
+n:חורף|{בַּחֹרֶף} יוֹרֵד גֶּשֶׁם.|It rains in the winter.
+n:קיץ|{בַּקַּיִץ} חַם מְאֹד.|It's very hot in the summer.
+n:אביב|{הָאָבִיב} כְּבָר כָּאן!|Spring is already here!
+n:חול|הַיְלָדִים מְשַׂחֲקִים {בַּחוֹל}.|The kids are playing in the sand.
+n:יער|טִיַּלְנוּ {בַּ·יַּעַר}.|We hiked in the forest.
+n:מדבר|הַנֶּגֶב הוּא {מִדְבָּר}.|The Negev is a desert.
+n:נהג|{הַנַּהָג} עָצַר בַּתַּחֲנָה.|The driver stopped at the station.
+n:זמר|הוּא {זַמָּר} מְפֻרְסָם.|He's a famous singer.
+n:צייר|{הַצַּיָּר} צִיֵּר אֶת הַ·יָּם.|The painter painted the sea.
+n:סופר|עַגְנוֹן הָיָה {סוֹפֵר} יִשְׂרְאֵלִי.|Agnon was an Israeli writer.
+n:שחקן|הוּא {שַׂחְקָן} כַּדּוּרֶגֶל.|He's a soccer player.
+n:אף|יֵשׁ לוֹ {אַף} גָּדוֹל.|He has a big nose.
+n:צוואר|כּוֹאֵב לִי {הַצַּוָּאר}.|My neck hurts.
+n:כתף|הוּא שָׂם יָד עַל {הַכָּתֵף} שֶׁלָּהּ.|He put a hand on her shoulder.
+n:דם|{הַדָּם} אָדֹם.|Blood is red.
+n:עור|יֵשׁ לָהּ {עוֹר} בָּהִיר.|She has fair skin.
+n:חמאה|אֲנִי אוֹהֵב לֶחֶם עִם {חֶמְאָה}.|I like bread with butter.
+n:דבש|בְּרֹאשׁ הַשָּׁנָה אוֹכְלִים תַּפּוּחַ {בִּדְבַשׁ}.|On Rosh Hashanah we eat apple dipped in honey.
+n:שוקולד|הַיְּלָדִים אוֹהֲבִים {שׁוֹקוֹלָד}.|Kids love chocolate.
+n:גלידה|בּוֹא נִקְנֶה {גְּלִידָה}!|Let's buy ice cream!
+n:מיץ|אֶפְשָׁר {מִיץ} תַּפּוּזִים?|Can I have some orange juice?
+n:בצל|צָרִיךְ {בָּצָל} לַמָּרָק.|You need an onion for the soup.
+n:אתר|בָּנִיתִי {אֲתָר} חָדָשׁ.|I built a new website.
+n:מסך|{הַמָּסָךְ} שֶׁל הַטֶּלֶפוֹן נִשְׁבַּר.|The phone's screen broke.
+n:הודעה|שָׁלַחְתִּי לְךָ {הוֹדָעָה}.|I sent you a message.
+n:סיסמה|צָרִיךְ {סִסְמָה} חֲדָשָׁה.|You need a new password.
+a:מרוצה|אֲנִי {מְרֻצֶּה} מֵהָעֲבוֹדָה הַחֲדָשָׁה.|I'm satisfied with the new job.
+a:מאושר|הוּא נִרְאָה {מְאֻשָּׁר}.|He looks happy.
+a:עצל|הֶחָתוּל שֶׁלִּי {עָצֵל} מְאֹד.|My cat is very lazy.
+a:אמיץ|הִיא {אַמִּיצָה} מְאֹד.|She's very brave.
+a:כועס|לָמָּה אַתָּה {כּוֹעֵס}?|Why are you angry?
+a:רטוב|הַבְּגָדִים {רְטֻבִּים} מֵהַגֶּשֶׁם.|The clothes are wet from the rain.
+a:יבש|הָאֲוִיר כָּאן {יָבֵשׁ}.|The air here is dry.
+a:רך|הַכָּרִית הַזֹּאת {רַכָּה}.|This pillow is soft.
+a:חד|זְהִירוּת, הַסַּכִּין {חַדָּה}!|Careful, the knife is sharp!
+a:נדיר|זֶה פֶּרַח {נָדִיר}.|That's a rare flower.
+a:נפוץ|זֶה שֵׁם {נָפוֹץ} בְּ·יִשְׂרָאֵל.|It's a common name in Israel.
+a:אמיתי|זֶה סִפּוּר {אֲמִתִּי}.|It's a true story.
+a:אפשרי|הַכֹּל {אֶפְשָׁרִי}.|Anything is possible.
+a:מבוגר|הַסֶּרֶט הַזֶּה {לִמְבֻגָּרִים} בִּלְבַד.|This movie is for adults only.
+a:טרי|הַלֶּחֶם {טָרִי}.|The bread is fresh.
+a:חריף|הָאֹכֶל {חָרִיף} מִדַּי.|The food is too spicy.
+a:מלוח|הַמָּרָק {מָלוּחַ}.|The soup is salty.
+a:שלם|אָכַלְתִּי פִּיצָה {שְׁלֵמָה}!|I ate a whole pizza!
+d:מהר|בּוֹא {מַהֵר}!|Come quickly!
+d:לאט|תְּדַבֵּר {לְאַט}, בְּבַקָּשָׁה.|Speak slowly, please.
+d:מאוד|הָאֹכֶל טָעִים {מְאֹד}.|The food is very tasty.
+d:עכשיו|אֲנִי עָסוּק {עַכְשָׁיו}.|I'm busy now.
+d:אז|גַּרְנוּ בְּחֵיפָה {וְאָז} עָבַרְנוּ לְתֵל אָבִיב.|We lived in Haifa and then moved to Tel Aviv.
+d:אחר כך|נֹאכַל {אַחַר כָּךְ}.|We'll eat later.
+d:היום|מָה אַתָּה עוֹשֶׂה {הַיּוֹם}?|What are you doing today?
+d:מחר|נִפָּגֵשׁ {מָחָר}.|We'll meet tomorrow.
+d:אתמול|{אֶתְמוֹל} הָיָה קַר.|It was cold yesterday.
+d:תמיד|הוּא {תָּמִיד} מְאַחֵר.|He's always late.
+d:אף פעם|לֹא הָיִיתִי {אַף פַּעַם} בְּאֵילַת.|I've never been to Eilat.
+d:לפעמים|{לִפְעָמִים} אֲנִי הוֹלֵךְ בָּרֶגֶל.|Sometimes I walk.
+d:כבר|{כְּבָר} אָכַלְתִּי.|I've already eaten.
+d:עדיין|הוּא {עֲדַיִן} יָשֵׁן.|He's still asleep.
+d:עוד|אֶפְשָׁר {עוֹד} קָפֶה?|Can I have more coffee?
+d:שוב|תַּגִּיד {שׁוּב}?|Can you say that again?
+d:פתאום|{פִּתְאֹם} הִתְחִיל לָרֶדֶת גֶּשֶׁם.|Suddenly it started to rain.
+d:מייד|אֲנִי בָּא {מִיָּד}!|I'm coming right away!
+d:בקרוב|נִתְרָאֶה {בְּקָרוֹב}!|See you soon!
+d:לאחרונה|{לְאַחֲרוֹנָה} אֲנִי עָיֵף כָּל הַזְּמַן.|Lately I'm tired all the time.
+d:מוקדם|קַמְתִּי {מֻקְדָּם} הַבֹּקֶר.|I got up early this morning.
+d:מאוחר|כְּבָר {מְאֻחָר}, בּוֹאוּ נֵלֵךְ.|It's late already, let's go.
+d:פה|אֲנִי גָּר {פֹּה}.|I live here.
+d:כאן|{כָּאן} יֵשׁ חֲנוּת טוֹבָה.|There's a good shop here.
+d:שם|הַסְּפָרִים {שָׁם}, עַל הַשֻּׁלְחָן.|The books are there, on the table.
+d:למעלה|הַחֶדֶר שֶׁלִּי {לְמַעְלָה}.|My room is upstairs.
+d:למטה|הַמְּכוֹנִית מְחַכָּה {לְמַטָּה}.|The car is waiting downstairs.
+d:בחוץ|קַר {בַּחוּץ}.|It's cold outside.
+d:בפנים|בּוֹאוּ נֵשֵׁב {בִּפְנִים}.|Come on, let's sit inside.
+d:קדימה|תִּסְתַּכֵּל {קָדִימָה}.|Look ahead.
+d:אחורה|הוּא לֹא מִסְתַּכֵּל {אֲחוֹרָה}.|He doesn't look back.
+d:הביתה|אֲנִי הוֹלֵךְ {הַבַּיְתָה}.|I'm going home.
+d:יחד|אֲנַחְנוּ עוֹבְדִים {יַחַד}.|We work together.
+d:לבד|הִיא גָּרָה {לְבַד}.|She lives alone.
+d:גם|{גַּם} אֲנִי רוֹצֶה!|I want some too!
+d:רק|יֵשׁ לִי {רַק} עֶשֶׂר דַּקּוֹת.|I only have ten minutes.
+d:כמעט|{כִּמְעַט} שָׁכַחְתִּי!|I almost forgot!
+d:בדיוק|זֶה {בְּדִיּוּק} מָה שֶׁרָצִיתִי.|That's exactly what I wanted.
+d:באמת|{בֶּאֱמֶת}?|Really?
+d:אולי|{אוּלַי} נֵלֵךְ לַ·יָּם.|Maybe we'll go to the beach.
+d:בטח|{בֶּטַח}, אֵין בְּעָיָה.|Sure, no problem.
+d:כנראה|{כַּנִּרְאֶה} יֵרֵד גֶּשֶׁם מָחָר.|It'll probably rain tomorrow.
+d:בדרך כלל|{בְּדֶרֶךְ כְּלָל} אֲנִי קָם בְּשֶׁבַע.|I usually get up at seven.
+d:בעצם|{בְּעֶצֶם}, אַתָּה צוֹדֵק.|Actually, you're right.
+d:לגמרי|שָׁכַחְתִּי {לְגַמְרֵי}!|I completely forgot!
+d:בכלל|אֲנִי לֹא עָיֵף {בִּכְלָל}.|I'm not tired at all.
+d:הרבה|הוּא קוֹרֵא {הַרְבֵּה}.|He reads a lot.
+d:קצת|אֲנִי מְדַבֵּר {קְצָת} עִבְרִית.|I speak a little Hebrew.
+d:מספיק|אָכַלְתִּי {מַסְפִּיק}, תּוֹדָה.|I've had enough, thanks.
+d:יותר|תְּדַבֵּר {יוֹתֵר} לְאַט.|Speak more slowly.
+d:פחות|אֲנִי רוֹצֶה לַעֲבֹד {פָּחוֹת}.|I want to work less.
+d:כל כך|הוּא {כָּל כָּךְ} נֶחְמָד!|He's so nice!
+d:ככה|עוֹשִׂים אֶת זֶה {כָּכָה}.|You do it like this.
+d:בסדר|הַכֹּל {בְּסֵדֶר}.|Everything's fine.
+d:בשקט|תְּדַבְּרוּ {בְּשֶׁקֶט}, הַתִּינוֹק יָשֵׁן.|Talk quietly, the baby is sleeping.
+d:בזהירות|תִּסַּע {בִּזְהִירוּת}!|Drive carefully!
+d:בערך|זֶה עוֹלֶה {בְּעֵרֶךְ} מֵאָה שְׁקָלִים.|It costs about a hundred shekels.
+d:איך|{אֵיךְ} אוֹמְרִים אֶת זֶה בְּעִבְרִית?|How do you say this in Hebrew?
+d:למה|{לָמָּה} אַתָּה צוֹחֵק?|Why are you laughing?
+d:מתי|{מָתַי} הָאוֹטוֹבּוּס מַגִּיעַ?|When does the bus come?
+d:איפה|{אֵיפֹה} הַתַּחֲנָה?|Where is the station?
+d:לאן|{לְאָן} אַתֶּם נוֹסְעִים?|Where are you going?
+v:טחן:paal|סָבְתָא {טָחֲנָה} אֶת הַבָּשָׂר.|Grandma ground the meat.
 `;

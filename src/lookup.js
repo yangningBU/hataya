@@ -4,7 +4,7 @@
 
 import { json, cleanWord, readJson, cachedJson, askClaude, EXAMPLE_SCHEMA, validExample } from './shared.js';
 
-const CACHE_VERSION = 'v3';
+const CACHE_VERSION = 'v4';
 
 const form = {
   type: 'object',
@@ -39,7 +39,7 @@ const SCHEMA = {
         additionalProperties: false,
         required: ['type', 'lemma', 'gloss', 'note', 'matched_form', 'gender', 'plural', 'adjective_forms', 'verb', 'example'],
         properties: {
-          type: { type: 'string', enum: ['noun', 'verb', 'adjective', 'other'] },
+          type: { type: 'string', enum: ['noun', 'verb', 'adjective', 'adverb', 'other'] },
           lemma: form,
           gloss: { type: 'string', description: 'Short English meaning.' },
           note: { type: 'string', description: 'One short learner-friendly remark (irregularities, usage), or empty.' },
@@ -74,7 +74,9 @@ Identify the dictionary word(s) it can be — up to 3, most likely first — and
 - noun: grammatical gender (m, f, or mf if both are used), the singular as lemma, and the plural (null if it has none). For nouns that exist only in the plural (מַיִם, מִכְנָסַיִם, אוֹפַנַּיִם), set both lemma and plural to that plural form, and say so in note. Never give an archaic or differently-meaning word as the singular.
 - adjective: lemma = masculine singular; adjective_forms = ms, fs, mp, fp.
 - verb: lemma = infinitive (or 3rd person masculine singular past if there is no infinitive); root letters; binyan; every form of past (9), present (ms, fs, mp, fp), future (10; for 2fp/3fp give the formal -נָה form when one exists), imperative (null if the verb has none) and infinitive. Use null for a single form that does not exist.
-- other: for words that are none of these (prepositions, names...), give lemma, gloss and a note only.
+- adverb (מַהֵר, תָּמִיד, אֶתְמוֹל, בְּדֶרֶךְ כְּלָל...): lemma and gloss; adverbs do not inflect.
+- other: for words that are none of these (prepositions, conjunctions, pronouns, names...), give lemma, gloss and a note only.
+Any word in a Hebrew dictionary counts, not only basic vocabulary. A word that is also an inflected form of another word gets an entry for each reading (טוֹחֵן: the noun "grinder; molar" and the present tense of the verb טָחַן).
 For every form, n is the standard vocalization with full nikkud, and p is the modern plain spelling following the Academy of the Hebrew Language ktiv male rules.
 Fields that do not apply to the entry's type must be null. Keep gloss and note short. matched_form says which form the input word is (null for English input).
 example: one short, natural sentence (4–10 words, everyday vocabulary) that uses the exact form the user typed — or the lemma, for English input — with that word, including any attached prefixes, wrapped in {curly braces}; give it with full nikkud, in plain spelling, and in English.`;

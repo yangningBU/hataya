@@ -235,6 +235,87 @@ const NOUNS_TSV = `
 בְּרִיאוּת|f|-|health
 עֶזְרָה|f|-|help
 תּוֹדָה|f|תּוֹדוֹת|thanks
+תֹּכֶן|m|תְּכָנִים|content, contents
+טוֹחֵן|m|טוֹחֲנִים|grinder; molar (tooth)
+מַטְחֵנָה|f|מַטְחֵנוֹת|grinder, mill
+שֵׁרוּת~שירות|m|שֵׁרוּתִים|שירותים|service
+מֵידָע|m|-|information
+מַדָּע|m|מַדָּעִים|science
+מֶחְקָר|m|מֶחְקָרִים|research, study
+חֶבְרָה|f|חֲבָרוֹת|company; society
+מֶמְשָׁלָה|f|מֶמְשָׁלוֹת|government
+חֹק|m|חֻקִּים|law
+מִשְׁפָּט|m|מִשְׁפָּטִים|sentence; trial
+כְּתֹבֶת|f|כְּתוֹבוֹת|address
+מַטָּרָה|f|מַטָּרוֹת|goal, aim
+תּוֹצָאָה|f|תּוֹצָאוֹת|result
+סִבָּה|f|סִבּוֹת|reason, cause
+דֻּגְמָה|f|דֻּגְמָאוֹת|example
+הַחְלָטָה|f|הַחְלָטוֹת|decision
+הִזְדַּמְּנוּת|f|הִזְדַּמְּנֻיּוֹת|opportunity, chance
+זִכָּרוֹן|m|זִכְרוֹנוֹת|זיכרונות|memory
+רֶגֶשׁ|m|רְגָשׁוֹת|feeling, emotion
+פַּחַד|m|פְּחָדִים|fear
+שִׂמְחָה|f|שְׂמָחוֹת|joy; celebration
+כַּעַס|m|-|anger
+מַזָּל|m|מַזָּלוֹת|luck
+סוֹד|m|סוֹדוֹת|secret
+אֱמֶת|f|-|truth
+שֶׁקֶר|m|שְׁקָרִים|lie
+כָּבוֹד|m|-|respect, honor
+חֵרוּת~חירות|f|-|freedom
+חֻפְשָׁה|f|חֻפְשׁוֹת|vacation, holiday
+טֶבַע|m|-|nature
+תַּרְבּוּת|f|תַּרְבֻּיּוֹת|culture
+כַּלְכָּלָה|f|-|economy
+פָּרָה|f|פָּרוֹת|cow
+עַכְבָּר|m|עַכְבָּרִים|mouse
+אַרְנָב|m|אַרְנָבִים|rabbit
+דֹּב|m|דֻּבִּים|bear
+אַרְיֵה|m|אֲרָיוֹת|lion
+פִּיל|m|פִּילִים|elephant
+נָחָשׁ|m|נְחָשִׁים|snake
+קוֹף|m|קוֹפִים|monkey
+מְקָרֵר|m|מְקָרְרִים|refrigerator
+תַּנּוּר|m|תַּנּוּרִים|oven
+סִיר|m|סִירִים|pot
+כִּיּוֹר|m|כִּיּוֹרִים|sink
+מַרְאָה|f|מַרְאוֹת|mirror
+מִטְרִיָּה|f|מִטְרִיּוֹת|umbrella
+מַפָּה|f|מַפּוֹת|map; tablecloth
+אַרְנָק|m|אַרְנָקִים|wallet
+מַתְכּוֹן|m|מַתְכּוֹנִים|recipe
+סִפְרִיָּה|f|סִפְרִיּוֹת|library
+מוּזֵיאוֹן|m|מוּזֵיאוֹנִים|museum
+תַּחֲנָה|f|תַּחֲנוֹת|station, stop
+בַּנְק|m|בַּנְקִים|bank
+מָלוֹן|m|מְלוֹנוֹת|hotel
+חֹרֶף|m|חֳרָפִים|חורפים|winter
+קַיִץ|m|קֵיצִים|summer
+אָבִיב|m|אֲבִיבִים|spring (season)
+חוֹל|m|חוֹלוֹת|sand
+יַעַר|m|יְעָרוֹת|forest
+מִדְבָּר|m|מִדְבָּרוֹת|desert
+נַהָג|m|נַהָגִים|driver
+זַמָּר|m|זַמָּרִים|singer
+צַיָּר|m|צַיָּרִים|painter
+סוֹפֵר|m|סוֹפְרִים|writer, author
+שַׂחְקָן|m|שַׂחְקָנִים|actor; player
+אַף|m|-|nose
+צַוָּאר|m|צַוָּארִים|neck
+כָּתֵף|f|כְּתֵפַיִם|shoulder
+דָּם|m|-|blood
+עוֹר|m|עוֹרוֹת|skin; leather
+חֶמְאָה|f|-|butter
+דְּבַשׁ|m|-|honey
+שׁוֹקוֹלָד|m|-|chocolate
+גְּלִידָה|f|גְּלִידוֹת|ice cream
+מִיץ|m|מִיצִים|juice
+בָּצָל|m|בְּצָלִים|onion
+אֲתָר|m|אֲתָרִים|site, website
+מָסָךְ|m|מָסַכִּים|screen
+הוֹדָעָה|f|הוֹדָעוֹת|message, announcement
+סִסְמָה~סיסמה|f|סִסְמָאוֹת|סיסמאות|password; slogan
 `;
 
 const NOUN_NOTES = {
@@ -253,6 +334,7 @@ const NOUN_NOTES = {
   'אוֹפַנַּיִם': 'Has no singular: one bicycle is also אוֹפַנַּיִם (אוֹפַנַּיִם חֲדָשִׁים, a new bike). The form is the dual of אוֹפָן, "wheel" (literary); in modern Hebrew אוֹפָן usually means "manner, way".',
   'צׇהֳרַיִם': 'Has no singular: צׇהֳרַיִם is dual in form (בַּצׇּהֳרַיִם, at noon).',
   'רוּחַ': 'Usually feminine.',
+  'טוֹחֵן': 'Also the present tense of טָחַן, to grind (הוּא טוֹחֵן קָפֶה, he grinds coffee). The machine is usually מַטְחֵנָה.',
 };
 
 const ADJECTIVES_TSV = `
@@ -346,6 +428,91 @@ const ADJECTIVES_TSV = `
 שָׁמֵן|שְׁמֵנָה|שְׁמֵנִים|שְׁמֵנוֹת|fat
 רָזֶה|רָזָה|רָזִים|רָזוֹת|thin
 מְצֻיָּן|מְצֻיֶּנֶת|מְצֻיָּנִים|מְצֻיָּנוֹת|excellent
+מְרֻצֶּה|מְרֻצָּה|מְרֻצִּים|מְרֻצּוֹת|satisfied, content
+מְאֻשָּׁר|מְאֻשֶּׁרֶת|מְאֻשָּׁרִים|מְאֻשָּׁרוֹת|happy (with life), content
+עָצֵל|עֲצֵלָה|עֲצֵלִים|עֲצֵלוֹת|lazy
+אַמִּיץ|אַמִּיצָה|אַמִּיצִים|אַמִּיצוֹת|brave
+כּוֹעֵס|כּוֹעֶסֶת|כּוֹעֲסִים|כּוֹעֲסוֹת|angry
+רָטֹב|רְטֻבָּה|רְטֻבִּים|רְטֻבּוֹת|wet
+יָבֵשׁ|יְבֵשָׁה|יְבֵשִׁים|יְבֵשׁוֹת|dry
+רַךְ|רַכָּה|רַכִּים|רַכּוֹת|soft
+חַד|חַדָּה|חַדִּים|חַדּוֹת|sharp
+נָדִיר|נְדִירָה|נְדִירִים|נְדִירוֹת|rare
+נָפוֹץ|נְפוֹצָה|נְפוֹצִים|נְפוֹצוֹת|common, widespread
+אֲמִתִּי|אֲמִתִּית|אֲמִתִּיִּים|אֲמִתִּיּוֹת|real, genuine
+אֶפְשָׁרִי|אֶפְשָׁרִית|אֶפְשָׁרִיִּים|אֶפְשָׁרִיּוֹת|possible
+מְבֻגָּר|מְבֻגֶּרֶת|מְבֻגָּרִים|מְבֻגָּרוֹת|adult, grown-up
+טָרִי|טְרִיָּה|טְרִיִּים|טְרִיּוֹת|fresh
+חָרִיף|חֲרִיפָה|חֲרִיפִים|חֲרִיפוֹת|spicy, hot
+מָלוּחַ|מְלוּחָה|מְלוּחִים|מְלוּחוֹת|salty
+שָׁלֵם|שְׁלֵמָה|שְׁלֵמִים|שְׁלֵמוֹת|whole, complete
+`;
+
+// Adverbs: word | English. Adverbs don't inflect. A plain-spelling override
+// can follow the word after "~" (פֹּה~פה).
+const ADVERBS_TSV = `
+מַהֵר|quickly, fast
+לְאַט|slowly
+מְאֹד|very
+עַכְשָׁיו|now
+אָז|then
+אַחַר כָּךְ|afterwards, later
+הַיּוֹם|today
+מָחָר|tomorrow
+אֶתְמוֹל|yesterday
+תָּמִיד|always
+אַף פַּעַם|never, ever
+לִפְעָמִים|sometimes
+כְּבָר|already
+עֲדַיִן~עדיין|still, yet
+עוֹד|more; still, yet
+שׁוּב|again
+פִּתְאֹם|suddenly
+מִיָּד|immediately
+בְּקָרוֹב|soon
+לְאַחֲרוֹנָה|recently, lately
+מֻקְדָּם|early
+מְאֻחָר|late
+פֹּה~פה|here
+כָּאן|here
+שָׁם|there
+לְמַעְלָה|up, upstairs
+לְמַטָּה|down, downstairs
+בַּחוּץ|outside
+בִּפְנִים|inside
+קָדִימָה|forward
+אֲחוֹרָה|backward
+הַבַּיְתָה|home (homeward)
+יַחַד|together
+לְבַד|alone, by oneself
+גַּם|also, too
+רַק|only
+כִּמְעַט|almost
+בְּדִיּוּק|exactly
+בֶּאֱמֶת|really, truly
+אוּלַי|maybe, perhaps
+בֶּטַח|sure, of course
+כַּנִּרְאֶה|apparently, probably
+בְּדֶרֶךְ כְּלָל|usually
+בְּעֶצֶם|actually
+לְגַמְרֵי|completely
+בִּכְלָל|at all; in general
+הַרְבֵּה|a lot, much, many
+קְצָת|a little, a bit
+מַסְפִּיק|enough
+יוֹתֵר|more
+פָּחוֹת|less
+כָּל כָּךְ|so (much)
+כָּכָה|like this, this way
+בְּסֵדֶר|okay, fine
+בְּשֶׁקֶט|quietly
+בִּזְהִירוּת|carefully
+בְּעֵרֶךְ|approximately, about
+אֵיךְ|how
+לָמָּה|why
+מָתַי|when
+אֵיפֹה~איפה|where
+לְאָן|where to
 `;
 
 const IMP = (ms, fs, mp, fp) => ({ ms, fs, mp, fp });
@@ -403,6 +570,7 @@ export const VERBS = [
   { r: 'סלח', b: 'paal', g: 'to forgive' },
   { r: 'שׁלח', b: 'paal', g: 'to send' },
   { r: 'לבשׁ', b: 'paal', g: 'to wear, to put on', fut: 'a' },
+  { r: 'טחן', b: 'paal', g: 'to grind', fut: 'a' },
   { r: 'רקד', b: 'paal', g: 'to dance' },
   { r: 'צחק', b: 'paal', g: 'to laugh' },
   { r: 'חזר', b: 'paal', g: 'to return, to repeat', c1Silent: false },
@@ -666,3 +834,8 @@ export const ADJECTIVES = parseRows(ADJECTIVES_TSV).map(([ms, fs, mp, fp, gloss]
   forms: { ms: form(ms), fs: form(fs), mp: form(mp), fp: form(fp) },
   gloss,
 }));
+
+export const ADVERBS = parseRows(ADVERBS_TSV).map(([field, gloss]) => {
+  const [word, plain] = field.split('~');
+  return { type: 'adverb', lemma: form(word, plain), gloss };
+});

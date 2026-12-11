@@ -7,7 +7,7 @@ import { searchKey } from '../public/lib/hebrew.js';
 import { keyVariants } from '../public/lib/sentence.js';
 
 const CACHE_VERSION = 'v1';
-const TYPES = ['noun', 'verb', 'adjective', 'other'];
+const TYPES = ['noun', 'verb', 'adjective', 'adverb', 'other'];
 
 const SYSTEM = `You write example sentences for learners of Modern Hebrew.
 Write one short, natural sentence (4–10 words, everyday vocabulary) that uses the exact word form the user gives, unchanged.

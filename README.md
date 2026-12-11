@@ -5,13 +5,14 @@ A small installable web app (PWA) for Hebrew learners. Type any Hebrew word and 
 - **Nouns**: masculine or feminine, singular and plural, plus notes on irregular cases (עִיר is feminine, לַיְלָה is masculine, מִלָּה takes ־ִים…)
 - **Verbs**: root, binyan, and every form: past, present, future, imperative, infinitive
 - **Adjectives**: masculine and feminine, singular and plural
+- **Adverbs** (מַהֵר, תָּמִיד, בְּדֶרֶךְ כְּלָל) and any other dictionary word: the meaning and an example
 - **An example sentence** for every result, with the word highlighted and an English translation
 
 You can type *any* form (הָלַכְתִּי, גְּדוֹלוֹת, וְהַסְּפָרִים) with or without nikkud, or an English word. A toggle shows forms with vowels (nikkud) or in standard plain spelling.
 
 ## How it works
 
-**Offline first.** A built-in dictionary of about 230 nouns, 90 adjectives and 220 verbs (counting each binyan separately) works with no connection. Verbs aren't stored form by form. A rule-based engine (`public/lib/conjugate.js`) generates them from the root and binyan. It handles:
+**Offline first.** A built-in dictionary of about 310 nouns, 110 adjectives, 60 adverbs and 220 verbs (counting each binyan separately) works with no connection. When a spelling fits more than one word (טוֹחֵן is both the noun "grinder" and the present tense of טָחַן), every match is shown, with dictionary forms first. Verbs aren't stored form by form. A rule-based engine (`public/lib/conjugate.js`) generates them from the root and binyan. It handles:
 
 - regular verbs in all seven binyanim
 - guttural roots (פ"ג, ע"ג, ל"ג)
@@ -23,7 +24,7 @@ Plain spellings follow the Academy of the Hebrew Language's ktiv male rules (`pu
 
 **Example sentences.** Every built-in word has a hand-written example (`public/lib/examples.js`) that works offline. If you type a form that the example doesn't use (you search הָלַכְתִּי but the example says הָלַכְנוּ) and you're online, the app asks AI (`/api/example`) for a sentence with that exact form. Until it arrives, the built-in example is shown. AI examples are saved on the device and cached at the edge, so each form costs one call at most. Words answered by the AI lookup get their example in that same response.
 
-**AI fallback.** For words that aren't in the dictionary, the app calls `/api/lookup`. This small Cloudflare Worker asks Claude for a structured analysis in the same format. Answers are cached at the edge and saved on the device, so a word you've looked up once also works offline. AI answers are marked **✦ AI**.
+**AI fallback.** For any other dictionary word (noun, verb, adjective, adverb or other), the app calls `/api/lookup`. This small Cloudflare Worker asks Claude for a structured analysis in the same format. Answers are cached at the edge and saved on the device, so a word you've looked up once also works offline. AI answers are marked **✦ AI**.
 
 ## Project layout
 
@@ -32,7 +33,7 @@ public/              static app (no build step)
   index.html, app.js, styles.css, sw.js, manifest.webmanifest, icons/
   lib/hebrew.js      nikkud utilities, plain-spelling conversion, search keys
   lib/conjugate.js   verb conjugation engine
-  lib/lexicon.js     built-in nouns, adjectives, verbs
+  lib/lexicon.js     built-in nouns, adjectives, adverbs, verbs
   lib/dictionary.js  search index over every form
 src/worker.js        Cloudflare Worker: serves public/ and routes /api/lookup
 src/lookup.js        AI word lookup (/api/lookup)
@@ -77,8 +78,9 @@ Add a line to `public/lib/lexicon.js`:
 
 - **Noun**: `singular|gender|plural|English`, with gender `m`, `f` or `mf`, and `-` for no plural.
 - **Adjective**: `ms|fs|mp|fp|English`
+- **Adverb**: `word|English`, with an optional plain spelling after `~` (`פֹּה~פה`).
 - **Verb**: an object such as `{ r: 'כתב', b: 'paal', g: 'to write' }`. Flags cover verbs the rules can't infer: `fut` (future vowel), `py`/`pn`/`pa` (weak first letter), `c1Silent`, and `forms` (to override individual forms).
 
-Every word also needs an example line in `public/lib/examples.js`: `key|Hebrew sentence with the {word} in braces|English`.
+Every word also needs an example line in `public/lib/examples.js`: `key|Hebrew sentence with the {word} in braces|English`, where the key is `n:`, `a:`, `d:` (adverb) or `v:root:binyan`.
 
 Run `npm test`. The tests check that every verb conjugates cleanly and that every word has an example whose highlighted word really is one of its forms.
